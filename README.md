@@ -263,4 +263,4 @@ The website design is inspired by clean and professional Catholic Diocese websit
 
 ## Author
 
-Developed by **Jonty Mies**.
+Developed by **Jonty Mishael**.
