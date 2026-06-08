@@ -9,8 +9,8 @@ const links = [
 
 function QuickLinks() {
   return (
-    <section className="max-w-7xl mx-auto px-6 py-16">
-      <h2 className="text-3xl font-bold text-blue-950 mb-8">
+    <section className="relative z-20 max-w-7xl mx-auto px-6 -mt-16 pb-16">
+      <h2 className="text-3xl font-bold text-white mb-8">
         Quick Access
       </h2>
 
